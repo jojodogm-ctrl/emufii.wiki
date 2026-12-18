@@ -31,7 +31,7 @@
 ## The match is missing inside the game
 
 1. Compare game editions, updates and regions. For external emulators, check the emulator version too.
-2. Finish the setup prompts on each device. For [GameCube or Wii](https://github.com/jojodogm-ctrl/emufii/wiki/GC-and-RVL) and [3DS or Sw](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS), check that everyone also appears in the emulator lobby.
+2. Finish the setup prompts on each device. For [GC or Wii](https://github.com/jojodogm-ctrl/emufii/wiki/GC-and-RVL) and [3DS or Sw](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS), check that everyone also appears in the emulator lobby.
 3. Have one player create a match. Everyone else should search in the same game mode, such as [local wireless on DS](https://github.com/jojodogm-ctrl/emufii/wiki/DS#start-a-wireless-match) or [Ad hoc on PSP](https://github.com/jojodogm-ctrl/emufii/wiki/PSP-and-PS2#psp).
 
 ## The screen stays black
