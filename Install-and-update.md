@@ -14,10 +14,12 @@ If no covers appear, [check the folder and rescan](https://github.com/jojodogm-c
 
 ## Update Emufii
 
-**From 3.0.0 or 2.0.x, install 3.0.1 manually.** Check your current version in **Settings → About → Version**.
+**From 3.0.0**, open **Settings → About → Check for Emufii updates**. Choose the 3.0.1 update and confirm installation when Android asks. Emufii reads the update information automatically.
+
+**From 2.0.x, or if the update does not appear**, install the APK manually.
 
 1. Back up your saves and keep the existing app installed.
-2. [Download the 3.0.1 APK](https://github.com/jojodogm-ctrl/emufii/releases/download/v3.0.1/Emufii-3.0.1-169.apk) and open it on your device.
+2. [Download the 3.0.1 APK](https://github.com/jojodogm-ctrl/emufii/releases/download/v3.0.1/Emufii-3.0.1-169.apk) and open it on your device. You can ignore the JSON file.
 3. Choose **Update** in Android. Reopen Emufii, check the version again and make sure your library is there.
 
 If you already completed setup, the first launch shows the box art options once. Choose **Continue** to return to your library. New installations include box art in the regular setup. Starting with 3.0.1, Emufii can check for future updates in the app.
