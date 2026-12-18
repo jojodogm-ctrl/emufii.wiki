@@ -2,13 +2,13 @@ Use **Settings → About → Version** to find the version and build installed o
 
 ## Find the source for your version
 
-| What you need | In Emufii |
+| What you need | Where to find it |
 | --- | --- |
-| The Android app | **Settings → About**, then the app source link |
+| Android 3.0.0 build 168 | [Complete source package](https://raw.githubusercontent.com/jojodogm-ctrl/emufii/main/releases/v3.0.0/Emufii-3.0.0-168-sources.zip) |
 | The coordinator and relay you connect to | **Settings → About → Online services source code** |
 | The 51 notices and written offer in build 168 | **Settings → About → Credits → Licences and source code** |
 
-On [Releases](https://github.com/jojodogm-ctrl/emufii/releases), choose the matching version and look under **Assets** for the named source package beside the APK. For [3.0.0 build 168](https://github.com/jojodogm-ctrl/emufii/releases/tag/v3.0.0), that file is `Emufii-3.0.0-168-sources.zip`. GitHub’s automatic archives can contain a different selection of files.
+Find the matching package in the [versioned source archives](https://github.com/jojodogm-ctrl/emufii/tree/main/releases). The source link in build 168 still points to the old location. For that build, use [Emufii-3.0.0-168-sources.zip](https://raw.githubusercontent.com/jojodogm-ctrl/emufii/main/releases/v3.0.0/Emufii-3.0.0-168-sources.zip) to get the app, native engines and build instructions.
 
 ## Build from source
 
@@ -21,7 +21,7 @@ Start with the [Android project and build instructions](https://github.com/jojod
 | Standard DS multiplayer | `silver-v2-source.tar.gz` |
 | Racing engine | `kart-source.tar.gz` |
 
-The online services download contains its own manifest and setup guide.
+The [online services download](https://coord.emufii.xyz/source) contains its own manifest and setup guide.
 
 ## Written source offer
 

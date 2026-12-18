@@ -4,7 +4,7 @@ Emufii 3.0 runs on **ARM64 phones and handhelds** with **Android 12 or later** (
 
 ## First installation
 
-1. Open the [latest Emufii release](https://github.com/jojodogm-ctrl/emufii/releases/latest). Under **Assets**, download the file ending in `.apk`. The source archives are for developers.
+1. [Download the Android 3.0.0 APK](https://github.com/jojodogm-ctrl/emufii/releases/download/v3.0.0/Emufii-3.0.0-168.apk). This is the only file you need to install Emufii.
 2. Open the APK and choose **Install**. If Android asks to let your browser or file manager install apps, check that you downloaded the APK from the Emufii release page before granting access.
 3. For multiplayer, select **With Emufii Online → Continue as a guest**. If you choose **Offline**, you can enable **Settings → Emufii Online** later.
 4. Choose **Pick the folder**, select the folder with your own games and keep the consoles you use enabled. Emufii scans subfolders as you finish setup.
@@ -14,21 +14,18 @@ If no covers appear, [check the folder and rescan](https://github.com/jojodogm-c
 
 ## Update Emufii
 
-Back up your saves and keep the current app installed. Check **Settings → About → Version** to pick the right update path.
+**Updating from 2.0.x to 3.0 requires a manual installation.** Check your current version in **Settings → About → Version**.
 
-| Installed version | How to update |
-| --- | --- |
-| 2.0.2 or 2.0.3 | Download the APK from [Releases](https://github.com/jojodogm-ctrl/emufii/releases/latest) and open it manually. |
-| 2.0.4 or later | Use the in-app update when offered, or open the official APK manually. |
-
-Choose **Update** in Android. Reopen Emufii, check the version again and make sure your library is there.
+1. Back up your saves and keep the existing app installed.
+2. [Download the 3.0.0 APK](https://github.com/jojodogm-ctrl/emufii/releases/download/v3.0.0/Emufii-3.0.0-168.apk) and open it on your device.
+3. Choose **Update** in Android. Reopen Emufii, check the version again and make sure your library is there.
 
 ## The update fails
 
 **Keep your installation and its data.** Clearing storage or uninstalling can erase local progress.
 
 1. Compare the installed version with the one you downloaded. Android can reject a downgrade.
-2. Download a fresh copy from the release page. If Android offers to install a second app, check whether you have a separate test edition.
+2. Download a fresh copy from the [official release](https://github.com/jojodogm-ctrl/emufii/releases/tag/v3.0.0). If Android offers to install a second app, check whether you have a separate test edition.
 3. If the update still fails, [send both version numbers and the exact message](https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting#ask-for-help).
 
 ## Check the APK signature
