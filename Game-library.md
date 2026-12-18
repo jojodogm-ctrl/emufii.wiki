@@ -40,4 +40,4 @@ To read a manual, choose **Box** and import your PDF in the case viewer. The lim
 Open **Music** to browse albums from supported games. Tap a track’s star or highlight it and press <kbd>Y</kbd> to save it. Choose **Shuffle favourites** to play your selection.
 
 - For the clip you hear while browsing covers, check **Settings → Appearance → Game music**.
-- For compatible Wii (RVL) games, select **Wii music** and choose the Dolphin folder containing `Wii/keys.bin`, or select your own `keys.bin` or `otp.bin`. Keep these files private.
+- For compatible RVL games, select **Wii music** and choose the Dolphin folder containing `Wii/keys.bin`, or select your own `keys.bin` or `otp.bin`. Keep these files private.

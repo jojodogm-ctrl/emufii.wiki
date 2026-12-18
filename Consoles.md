@@ -6,11 +6,11 @@ First, [find your game in the compatibility list](https://github.com/jojodogm-ct
 | --- | --- | --- |
 | NES, SNES, N64 | [Emufii](#nes-snes-and-n64) | Multiplayer on one console |
 | DS | [Emufii on Android 13+](https://github.com/jojodogm-ctrl/emufii/wiki/DS) | Local wireless with a cartridge for each player |
-| GameCube, Wii (RVL) | [Dolphin](https://github.com/jojodogm-ctrl/emufii/wiki/GC-and-RVL) | Multiplayer on one console through NetPlay |
+| GC, RVL | [Dolphin](https://github.com/jojodogm-ctrl/emufii/wiki/GC-and-RVL) | Multiplayer on one console through NetPlay |
 | 3DS | [Azahar](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS#3ds) | Local wireless |
 | Sw | [Eden](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS#sw) | Local wireless (LDN) |
 | PSP | [PPSSPP](https://github.com/jojodogm-ctrl/emufii/wiki/PSP-and-PS2#psp) | Ad hoc |
-| PlayStation 2 | [ARMSX2](https://github.com/jojodogm-ctrl/emufii/wiki/PSP-and-PS2#ps2) | LAN or System Link |
+| PS2 | [ARMSX2](https://github.com/jojodogm-ctrl/emufii/wiki/PSP-and-PS2#ps2) | LAN or System Link |
 
 ## Find your game
 

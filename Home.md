@@ -22,10 +22,10 @@
 | --- | --- |
 | DS | [Start a wireless match](https://github.com/jojodogm-ctrl/emufii/wiki/DS#start-a-wireless-match) · [Check Leap editions and room sizes](https://github.com/jojodogm-ctrl/emufii/wiki/Leap-compatibility) |
 | NES, SNES, N64 | [Play with one controller per person](https://github.com/jojodogm-ctrl/emufii/wiki/Consoles#nes-snes-and-n64) |
-| GameCube, Wii | [Set up Dolphin NetPlay](https://github.com/jojodogm-ctrl/emufii/wiki/GC-and-RVL) |
+| GC, RVL | [Set up Dolphin NetPlay](https://github.com/jojodogm-ctrl/emufii/wiki/GC-and-RVL) |
 | 3DS | [Join an Azahar room](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS#3ds) |
 | Sw | [Use local wireless in Eden](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS#sw) |
-| PSP, PlayStation 2 | [Play ad hoc with PPSSPP](https://github.com/jojodogm-ctrl/emufii/wiki/PSP-and-PS2#psp) · [Set up LAN with ARMSX2](https://github.com/jojodogm-ctrl/emufii/wiki/PSP-and-PS2#ps2) |
+| PSP, PS2 | [Play ad hoc with PPSSPP](https://github.com/jojodogm-ctrl/emufii/wiki/PSP-and-PS2#psp) · [Set up LAN with ARMSX2](https://github.com/jojodogm-ctrl/emufii/wiki/PSP-and-PS2#ps2) |
 
 ## Where are you stuck?
 

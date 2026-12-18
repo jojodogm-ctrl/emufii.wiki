@@ -24,4 +24,4 @@ First, check the game’s manual for **LAN** or **System Link**. A game with onl
 
 Some PSP and PS2 games offer **Play on a revival server** on the game card. To meet there, select the same community server and follow its prompts. For a private Emufii room, choose **Private** before selecting **Host**.
 
-[PSP games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#psp) · [PS2 games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#playstation-2) · [Connection help](https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting#the-room-will-not-connect)
+[PSP games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#psp) · [PS2 games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#ps2) · [Connection help](https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting#the-room-will-not-connect)

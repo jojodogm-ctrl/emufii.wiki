@@ -1,6 +1,6 @@
-**GameCube and Wii use Dolphin NetPlay.** Install [Dolphin](https://dolphin-emu.org) on each device. Use the same version and game dump. Check that everyone can open the game in Dolphin before setting up a room.
+**GC and RVL use Dolphin NetPlay.** Install [Dolphin](https://dolphin-emu.org) on each device. Use the same version and game dump. Check that everyone can open the game in Dolphin before setting up a room.
 
-> **Back up your saves before hosting.** Depending on the host’s settings, Dolphin can send guests a GameCube memory card, game saves, the Wii Mii database or active cheat codes. Review the NetPlay synchronization settings together before joining.
+> **Back up your saves before hosting.** Depending on the host’s settings, Dolphin can send guests a GC memory card, game saves, the RVL Mii database or active cheat codes. Review the NetPlay synchronization settings together before joining.
 
 ## Get into the same lobby
 
@@ -13,7 +13,7 @@ Choose the in-game mode you would use on one console, such as split-screen racin
 
 ## Player two cannot move
 
-For GameCube, open **Players → Mapping** in Dolphin and assign each player a different port.
+For GC, open **Players → Mapping** in Dolphin and assign each player a different port.
 
 With one controller per device, choose **Overlay Controls → Choose Controller → GameCube Controller 1** on every touchscreen. Even the guest assigned to port 2 uses the first controller on their own device.
 
@@ -34,4 +34,4 @@ Save your progress, then choose **Back → Exit Emulation** in Dolphin. Return t
 
 If players see different results, stop the game and compare game revisions and save settings before trying again.
 
-[GameCube games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#gamecube) · [Wii games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#wii) · [Connection help](https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting#the-room-will-not-connect)
+[GC games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#gc) · [RVL games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#rvl) · [Connection help](https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting#the-room-will-not-connect)
