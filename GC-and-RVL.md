@@ -1,4 +1,4 @@
-**GC and RVL use Dolphin NetPlay.** Install [Dolphin](https://dolphin-emu.org) on each device. Use the same version and game dump. Check that everyone can open the game in Dolphin before setting up a room.
+**GameCube and Wii use Dolphin NetPlay.** Install [Dolphin](https://dolphin-emu.org) on each device. Use the same version and game dump. Check that everyone can open the game in Dolphin before setting up a room.
 
 > **Back up your saves before hosting.** Depending on the host’s settings, Dolphin can send guests a GC memory card, game saves, the RVL Mii database or active cheat codes. Review the NetPlay synchronization settings together before joining.
 
@@ -34,4 +34,4 @@ Save your progress, then choose **Back → Exit Emulation** in Dolphin. Return t
 
 If players see different results, stop the game and compare game revisions and save settings before trying again.
 
-[GC games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#gc) · [RVL games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#rvl) · [Connection help](https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting#the-room-will-not-connect)
+[GameCube games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#gamecube) · [Wii games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#wii) · [Connection help](https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting#the-room-will-not-connect)

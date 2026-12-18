@@ -12,7 +12,7 @@
 - [NES, SNES and N64](https://github.com/jojodogm-ctrl/emufii/wiki/Consoles#nes-snes-and-n64)
 - [DS](https://github.com/jojodogm-ctrl/emufii/wiki/DS)
 - [Leap compatibility](https://github.com/jojodogm-ctrl/emufii/wiki/Leap-compatibility)
-- [GC and RVL](https://github.com/jojodogm-ctrl/emufii/wiki/GC-and-RVL)
+- [GameCube and Wii](https://github.com/jojodogm-ctrl/emufii/wiki/GC-and-RVL)
 - [3DS and Sw](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS)
 - [PSP and PS2](https://github.com/jojodogm-ctrl/emufii/wiki/PSP-and-PS2)
 
