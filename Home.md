@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jojodogm-ctrl/emufii/releases/download/v3.0.0/Emufii-3.0.0-168.apk">Download the APK</a> ·
+  <a href="https://github.com/jojodogm-ctrl/emufii/releases/download/v3.0.1/Emufii-3.0.1-169.apk">Download the APK</a> ·
   <a href="https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md">Find a compatible game</a> ·
   <a href="https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting">Fix a connection</a>
 </p>

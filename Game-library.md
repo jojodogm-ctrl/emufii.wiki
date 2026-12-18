@@ -29,6 +29,8 @@ Choose **Play** for solo play or [Host](https://github.com/jojodogm-ctrl/emufii/
 
 ## Covers and PDF manuals
 
+Emufii checks for missing covers automatically and keeps your custom images. During setup, you can download the optional LaunchBox database or choose **Open SteamGridDB** to sign in and copy your API key.
+
 A tile with initials can still launch a game. Choose **Images** on the game card to pick your own cover. See **Settings → Artwork** for additional sources.
 
 To read a manual, choose **Box** and import your PDF in the case viewer. The limit is **64 MB**. Keep the original file available in case you need to open it again.

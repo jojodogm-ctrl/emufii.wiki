@@ -4,9 +4,10 @@ Use **Settings → About → Version** to find the version and build installed o
 
 | What you need | Where to find it |
 | --- | --- |
+| Android 3.0.1 build 169 | [Complete source package](https://raw.githubusercontent.com/jojodogm-ctrl/emufii/main/releases/v3.0.1/Emufii-3.0.1-169-sources.zip) |
 | Android 3.0.0 build 168 | [Complete source package](https://raw.githubusercontent.com/jojodogm-ctrl/emufii/main/releases/v3.0.0/Emufii-3.0.0-168-sources.zip) |
 | The coordinator and relay you connect to | **Settings → About → Online services source code** |
-| The 51 notices and written offer in build 168 | **Settings → About → Credits → Licences and source code** |
+| The notices and written offer in build 169 | **Settings → About → Credits → Licences and source code** |
 
 Find the matching package in the [versioned source archives](https://github.com/jojodogm-ctrl/emufii/tree/main/releases). The source link in build 168 still points to the old location. For that build, use [Emufii-3.0.0-168-sources.zip](https://raw.githubusercontent.com/jojodogm-ctrl/emufii/main/releases/v3.0.0/Emufii-3.0.0-168-sources.zip) to get the app, native engines and build instructions.
 

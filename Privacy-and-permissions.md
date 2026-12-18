@@ -38,3 +38,9 @@ Accessibility access can read your screen and interact with apps on your behalf.
 - **Invitations** — Check **Settings → System → Notifications** for alerts.
 - **Disconnects when you open another app** — Check **Settings → System → Battery optimisation**. Excluding Emufii can keep a session running in the background and may use more battery.
 - **Party panel** — The separate overlay permission lets the panel appear over a game.
+
+## Crash reports and feedback
+
+When Emufii offers to send a crash report, you can decline, send it once or enable automatic reports. Change your choice under **Settings → System → Crash logs**. Reports go to the Emufii GlitchTip server, which sees your connection IP address.
+
+To send a description and an optional screenshot, use **Settings → System → Help → Report a problem**. Review the image for personal details before sending it.

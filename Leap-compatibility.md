@@ -12,7 +12,7 @@ If the badge is missing, [check for standard or external wireless](https://githu
 
 ## Room sizes by cartridge code
 
-Emufii 3.0.0 build 168 has **29 games and 30 launchable cartridge profiles**. Search by title or four-character code. Revisions can share a code, so confirm the edition on your device.
+Emufii 3.0.1 build 169 has **29 games and 30 launchable cartridge profiles**. Search by title or four-character code. Revisions can share a code, so confirm the edition on your device.
 
 | Game | Cartridge | Players |
 | --- | --- | --- |
@@ -63,4 +63,4 @@ Use the same edition unless your two copies appear together in one row below. Th
 
 Standard wireless always needs identical files. [Compare your copies](https://github.com/jojodogm-ctrl/emufii/wiki/DS#my-copy-doesnt-match) or [check the in-game lobby](https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting#the-match-is-missing-inside-the-game).
 
-[All compatible games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md) · [DS profiles for build 168](https://github.com/jojodogm-ctrl/emufii/blob/v3.0.0/android-3.0/project/app-android/app/src/main/assets/ds-runtime-profiles.json)
+[All compatible games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md) · [DS profiles for build 169](https://github.com/jojodogm-ctrl/emufii/blob/v3.0.1/android-3.0/project/app-android/app/src/main/assets/ds-runtime-profiles.json)
