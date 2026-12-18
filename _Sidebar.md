@@ -10,10 +10,10 @@
 
 - [Choose an emulator](https://github.com/jojodogm-ctrl/emufii/wiki/Consoles)
 - [NES, SNES and N64](https://github.com/jojodogm-ctrl/emufii/wiki/Consoles#nes-snes-and-n64)
-- [Nintendo DS](https://github.com/jojodogm-ctrl/emufii/wiki/DS)
+- [DS](https://github.com/jojodogm-ctrl/emufii/wiki/DS)
 - [Leap compatibility](https://github.com/jojodogm-ctrl/emufii/wiki/Leap-compatibility)
 - [GameCube and Wii](https://github.com/jojodogm-ctrl/emufii/wiki/GC-and-RVL)
-- [3DS and Switch](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS)
+- [3DS and Sw](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS)
 - [PSP and PS2](https://github.com/jojodogm-ctrl/emufii/wiki/PSP-and-PS2)
 
 **About Emufii**

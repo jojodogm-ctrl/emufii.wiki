@@ -27,7 +27,7 @@ The room connects your devices. You may still need to join an emulator lobby or 
 | [NES, SNES, N64](https://github.com/jojodogm-ctrl/emufii/wiki/Consoles#nes-snes-and-n64) | The host uses controller 1. Start the game’s multiplayer mode. |
 | [DS](https://github.com/jojodogm-ctrl/emufii/wiki/DS#start-a-wireless-match) | Finish preparation and save choices. Choose the same local wireless mode in the game. |
 | [GameCube, Wii](https://github.com/jojodogm-ctrl/emufii/wiki/GC-and-RVL) | Enter the Dolphin NetPlay lobby. The host picks the game and starts it for everyone. |
-| [3DS, Switch](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS) | Join the same emulator lobby, then create one local wireless match. |
+| [3DS, Sw](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS) | Join the same emulator lobby, then create one local wireless match. |
 | [PSP, PS2](https://github.com/jojodogm-ctrl/emufii/wiki/PSP-and-PS2) | The host creates an Ad hoc or LAN match in the game. Guests select the same mode and join. |
 
 [Everyone’s connected but the match is missing](https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting#the-match-is-missing-inside-the-game)

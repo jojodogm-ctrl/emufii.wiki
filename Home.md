@@ -12,7 +12,7 @@
 ## Your first match
 
 1. **On each device**, [install Emufii](https://github.com/jojodogm-ctrl/emufii/wiki/Install-and-update) and choose the folder that holds your games. You can play as a guest.
-2. **On the host device**, hold the cover or press <kbd>Y</kbd>. Check **Version**, switch **Open** to **Private** and choose [Host](https://github.com/jojodogm-ctrl/emufii/wiki/Play-with-friends#host-a-room).
+2. **On the host device**, hold the cover or press <kbd>Y</kbd>. Check **Version**, change **Open** to **Private** and choose [Host](https://github.com/jojodogm-ctrl/emufii/wiki/Play-with-friends#host-a-room).
 3. **On the other device**, open **Sessions → Join with a code**. Enter the [six-character room code](https://github.com/jojodogm-ctrl/emufii/wiki/Play-with-friends#join-a-room).
 4. **Once everyone is in the room**, follow the prompts for your console. In games with a wireless menu, one player creates a match there and the others join.
 
@@ -20,11 +20,11 @@
 
 | Console | How to play together |
 | --- | --- |
-| Nintendo DS | [Start a wireless match](https://github.com/jojodogm-ctrl/emufii/wiki/DS#start-a-wireless-match) · [Check Leap editions and room sizes](https://github.com/jojodogm-ctrl/emufii/wiki/Leap-compatibility) |
-| NES, SNES, Nintendo 64 | [Play with one controller per person](https://github.com/jojodogm-ctrl/emufii/wiki/Consoles#nes-snes-and-n64) |
+| DS | [Start a wireless match](https://github.com/jojodogm-ctrl/emufii/wiki/DS#start-a-wireless-match) · [Check Leap editions and room sizes](https://github.com/jojodogm-ctrl/emufii/wiki/Leap-compatibility) |
+| NES, SNES, N64 | [Play with one controller per person](https://github.com/jojodogm-ctrl/emufii/wiki/Consoles#nes-snes-and-n64) |
 | GameCube, Wii | [Set up Dolphin NetPlay](https://github.com/jojodogm-ctrl/emufii/wiki/GC-and-RVL) |
-| Nintendo 3DS | [Join an Azahar room](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS#3ds) |
-| Nintendo Switch | [Use local wireless in Eden](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS#ns) |
+| 3DS | [Join an Azahar room](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS#3ds) |
+| Sw | [Use local wireless in Eden](https://github.com/jojodogm-ctrl/emufii/wiki/3DS-and-NS#sw) |
 | PSP, PlayStation 2 | [Play ad hoc with PPSSPP](https://github.com/jojodogm-ctrl/emufii/wiki/PSP-and-PS2#psp) · [Set up LAN with ARMSX2](https://github.com/jojodogm-ctrl/emufii/wiki/PSP-and-PS2#ps2) |
 
 ## Where are you stuck?

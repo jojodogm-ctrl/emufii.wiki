@@ -1,4 +1,4 @@
-Use [Azahar for Nintendo 3DS](#3ds) or [Eden for Nintendo Switch](#ns). Everyone needs the same emulator version, game update and downloadable content. Check that the emulator build includes multiplayer.
+Use [Azahar for 3DS](#3ds) or [Eden for Sw](#sw). Everyone needs the same emulator version, game update and downloadable content. Check that the emulator build includes multiplayer.
 
 You’ll meet in Emufii, join the emulator’s lobby and then start a local wireless match inside the game. If automatic setup is unavailable, choose **Manual setup** and keep Emufii’s connection details handy.
 
@@ -16,11 +16,13 @@ You’ll meet in Emufii, join the emulator’s lobby and then start a local wire
 
 If the game disconnects while everyone is still in the Azahar lobby, save and exit the game on all devices, then restart together. If the relay stopped, leave the old lobby and join the new one first.
 
-## NS
+<a name="ns"></a>
+
+## Sw
 
 1. Install [Eden](https://eden-emu.dev). Give each player a **different nickname**. Eden rejects duplicate names in a room.
 2. [Meet in an Emufii room](https://github.com/jojodogm-ctrl/emufii/wiki/Play-with-friends) and read the setup prompt. When Emufii has already opened a server room, **everyone joins it**, including the host.
 3. For manual setup, open **Settings → Multiplayer** in Eden. Choose **Join** for an existing room. The host should choose **Create** only when Emufii asks them to open a new room.
 4. Check that everyone appears in the lobby. In the game, choose **local wireless** (LDN). One player creates the match and the others join.
 
-[3DS games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#nintendo-3ds) · [Switch games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#nintendo-switch) · [The match is missing](https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting#the-match-is-missing-inside-the-game)
+[3DS games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#3ds) · [Sw games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#sw) · [The match is missing](https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting#the-match-is-missing-inside-the-game)

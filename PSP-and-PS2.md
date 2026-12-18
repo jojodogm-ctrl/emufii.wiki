@@ -7,7 +7,7 @@ Set up [PPSSPP for PSP](#psp) or [ARMSX2 for PS2](#ps2) on every device before h
 3. Choose the **folder containing** `PSP/SYSTEM/ppsspp.ini`. For example, if the full path is `Games/Portable/PSP/SYSTEM/ppsspp.ini`, select **Portable**.
 4. Once the setting shows **Ready**, [host or join a room](https://github.com/jojodogm-ctrl/emufii/wiki/Play-with-friends). Follow the launch prompt and select **Ad hoc** inside the game. One player creates the match and the others join.
 
-If you move the memory-stick folder, grant Emufii access to the new location. Exit to PPSSPP’s menu before switching between private and public play.
+If you move the memory-stick folder, grant Emufii access to the new location. Exit to PPSSPP’s menu before moving between private and public play.
 
 ## PS2
 

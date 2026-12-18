@@ -51,4 +51,4 @@ Leap and standard wireless run inside Emufii. For solo play, install a compatibl
 
 Some games can connect to [Kaeru WFC](https://kaeru.world). On the game card, choose **Play on a revival server**, use a compatible emulator such as melonDS and follow the [VPN prompt](https://github.com/jojodogm-ctrl/emufii/wiki/Privacy-and-permissions#session-vpn). Open the game’s online menu. Each player connects directly to the service.
 
-[Check DS games](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#nintendo-ds) · [Troubleshoot a missing match](https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting#the-match-is-missing-inside-the-game)
+[Find DS games for Kaeru WFC](https://github.com/jojodogm-ctrl/emufii/blob/main/COMPATIBLE-GAMES.md#ds) · [Troubleshoot a missing match](https://github.com/jojodogm-ctrl/emufii/wiki/Troubleshooting#the-match-is-missing-inside-the-game)

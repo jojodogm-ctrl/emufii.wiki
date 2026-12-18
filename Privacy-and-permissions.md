@@ -36,5 +36,5 @@ Accessibility access can read your screen and interact with apps on your behalf.
 ## Alerts and background play
 
 - **Invitations** — Check **Settings → System → Notifications** for alerts.
-- **Disconnects when switching apps** — Check **Settings → System → Battery optimisation**. Excluding Emufii can keep a session running in the background and may use more battery.
+- **Disconnects when you open another app** — Check **Settings → System → Battery optimisation**. Excluding Emufii can keep a session running in the background and may use more battery.
 - **Party panel** — The separate overlay permission lets the panel appear over a game.
